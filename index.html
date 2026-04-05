@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>خلاصة مادة كويز اضطرابات اللغة | </title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #f0f7ff;
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+            color: #1a2c3e;
+            line-height: 1.55;
+            padding: 2rem 1.5rem;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .hero {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            position: relative;
+        }
+        .hero h1 {
+            font-size: 2.7rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #1e4a6e, #2b7a62);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+            padding: 0 1rem;
+            letter-spacing: -0.5px;
+        }
+        .hero i {
+            background: #eef2fa;
+            padding: 0.5rem;
+            border-radius: 50%;
+            margin: 0 0.5rem;
+            color: #2b7a62;
+            font-size: 1.8rem;
+        }
+        .sub {
+            color: #3a6b5e;
+            font-weight: 500;
+            border-top: 2px solid #cbdde6;
+            display: inline-block;
+            padding-top: 0.5rem;
+            margin-top: 0.5rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 1.8rem;
+            margin-bottom: 2.5rem;
+        }
+        .card {
+            background: white;
+            border-radius: 2rem;
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.05), 0 2px 5px rgba(0, 0, 0, 0.02);
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s;
+            border: 1px solid #e2edf2;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.12);
+        }
+        .card-header {
+            padding: 1.2rem 1.5rem;
+            font-weight: 800;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            border-bottom: 3px solid;
+        }
+        .card-header i {
+            font-size: 1.8rem;
+            width: 2rem;
+        }
+        .page-badge {
+            background: rgba(0,0,0,0.08);
+            border-radius: 40px;
+            font-size: 0.75rem;
+            padding: 0.2rem 0.8rem;
+            font-weight: 600;
+            margin-right: auto;
+            font-family: monospace;
+        }
+        .card-content {
+            padding: 1.3rem 1.5rem 1.8rem;
+        }
+        .header-blue { background: #e6f3fc; border-bottom-color: #2c7da0; }
+        .header-green { background: #e3f5ec; border-bottom-color: #2e8b57; }
+        .header-orange { background: #fff0e0; border-bottom-color: #e67e22; }
+        .header-purple { background: #f1e6ff; border-bottom-color: #8e6ab2; }
+        .header-teal { background: #dcf7f0; border-bottom-color: #1f8a7a; }
+        .header-rose { background: #ffe6ef; border-bottom-color: #c44569; }
+        .header-gray { background: #edf2f7; border-bottom-color: #5a6e7a; }
+        .header-mint { background: #e0f2e9; border-bottom-color: #3b8b6e; }
+
+        .list-icon {
+            margin-left: 0.6rem;
+            color: #2c7da0;
+            font-size: 0.9rem;
+            width: 1.4rem;
+            display: inline-block;
+            text-align: center;
+        }
+        ul, .list-bullet {
+            list-style: none;
+            padding-right: 0;
+        }
+        li {
+            margin-bottom: 0.65rem;
+            position: relative;
+            padding-right: 0.2rem;
+        }
+        .badge {
+            display: inline-block;
+            background: #eef2fa;
+            border-radius: 30px;
+            padding: 0.2rem 0.8rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #1e4a6e;
+            margin-right: 0.5rem;
+        }
+        .effect-size {
+            font-family: monospace;
+            background: #f1f9f9;
+            border-radius: 14px;
+            padding: 0.2rem 0.5rem;
+            font-weight: 700;
+            color: #c0392b;
+            font-size: 0.85rem;
+        }
+        .small-note {
+            font-size: 0.8rem;
+            color: #4f6f7a;
+            margin-top: 0.7rem;
+            border-right: 3px solid #cbdde6;
+            padding-right: 0.7rem;
+        }
+        hr {
+            margin: 1rem 0;
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to left, #ccc, transparent);
+        }
+        .table-mini {
+            background: #fafcfd;
+            border-radius: 20px;
+            padding: 0.8rem;
+            margin-top: 0.8rem;
+            font-size: 0.85rem;
+            border: 1px solid #e0edf2;
+        }
+        .keyword {
+            font-weight: 700;
+            color: #1e5b6e;
+            background: #eef3fc;
+            border-radius: 12px;
+            padding: 0.1rem 0.4rem;
+            display: inline-block;
+            margin: 0.2rem 0;
+        }
+        .eng-term {
+            direction: ltr;
+            display: inline-block;
+            background: #fff2df;
+            padding: 0.05rem 0.5rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-family: monospace;
+            font-weight: 600;
+            color: #aa6f20;
+            margin-right: 0.3rem;
+        }
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin: 1rem 0 0.5rem 0;
+            color: #1f5e5a;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .two-col-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.2rem 1rem;
+        }
+        .gloss {
+            font-size: 0.78rem;
+            color: #526e7a;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 1.8rem;
+            font-family: 'Tajawal', monospace;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            border-top: 2px dashed #bdd3df;
+            color: #3b7a6e;
+        }
+        .footer span {
+            font-weight: 600;
+            background: #ffffffba;
+            padding: 0.2rem 1rem;
+            border-radius: 60px;
+        }
+        @media (max-width: 700px) {
+            body { padding: 1rem; }
+            .card-header { font-size: 1.2rem; }
+            .hero h1 { font-size: 1.9rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <i class="fas fa-brain"></i>
+        <h1>خلاصة مادة كويز اضطرابات اللغة</h1>
+        <div class="sub"><i class="fas fa-book-open"></i> مادة الكويز 8 صفحات </div>
+    </div>
+
+    <!-- ======================= الصفحة 1 ======================= -->
+    <div class="card">
+        <div class="card-header header-blue">
+            <i class="fas fa-chart-pie"></i> الصفحة 1 · الوبائيات والتعريفات الأساسية
+            <span class="page-badge"><i class="fas fa-file-alt"></i> صفحة 1</span>
+        </div>
+        <div class="card-content">
+            <p><strong><i class="fas fa-percent list-icon"></i> الإحصائيات الدقيقة (من الدليل):</strong></p>
+            <ul>
+                <li><span class="keyword">9.9%</span> من الأطفال لديهم صعوبات في تطور اللغة (DLD). <span class="eng-term">Developmental Language Disorder</span></li>
+                <li><span class="keyword">7.6%</span> DLD بدون إعاقات خطيرة (مطابق لـ CATALISE). <span class="eng-term">CATALISE consortium</span></li>
+                <li><span class="keyword">2.3%</span> DLD مع أمراض مصاحبة <span class="eng-term">Comorbidities</span> (فقدان سمع، توحد، إعاقة ذهنية، متلازمات).</li>
+                <li>نسبة الأولاد الذين يتلقون علاجاً لغوياً: <span class="keyword">14.3%</span>، البنات <span class="keyword">9%</span> (بيانات التأمين الصحي الألماني).</li>
+            </ul>
+            <p><strong>مقارنة التعاريف:</strong> في <span class="keyword">ICD-11</span> (6A01.2) → <span class="eng-term">Developmental language disorder</span>. بينما <span class="eng-term">CATALISE</span> يسمي DLD فقط للحالات دون comorbidities. أما الدليل الألماني فيشمل الحالتين تحت مسمى DLD.</p>
+            <p><strong>المجالات اللغوية المتأثرة (Box 1):</strong> <span class="eng-term">Phonological, Lexical-semantic, Morpho-syntactic, Pragmatic/communication.</span></p>
+            <div class="small-note"><i class="fas fa-language"></i> مصطلحات إضافية: <span class="eng-term">Specific developmental disorders (ICD-10 F80)</span> · <span class="eng-term">Environmental language difficulties</span> (تمييز عن DLD).</div>
+        </div>
+    </div>
+
+    <!-- ======================= الصفحة 2 (النحو + المنهجية + LT) ======================= -->
+    <div class="grid">
+        <div class="card">
+            <div class="card-header header-green">
+                <i class="fas fa-diagram-project"></i> الصفحة 2 · الضعف النحوي-الصرفي & المنهجية
+                <span class="page-badge">صفحة 2</span>
+            </div>
+            <div class="card-content">
+                <p><strong>Grammatical (morpho-syntactic) impairment:</strong> <span class="eng-term">Syntax</span> (ترتيب الكلمات) + <span class="eng-term">Morphology</span> (صرف، تصريفات).</p>
+                <ul>
+                    <li><i class="fas fa-times-circle list-icon"></i> أعراض: حذف الفاعل <span class="eng-term">omission of subject</span>، أخطاء موقع الفعل، نقص الجمل الثانوية، أخطاء في التوافق (<span class="eng-term">subject-verb agreement</span>).</li>
+                    <li><i class="fas fa-tools list-icon"></i> العلاج: دمج <span class="keyword">implicit methods</span> (إعادة الصياغة recasts، توسيع expansions) مع <span class="keyword">explicit methods</span> (تعليمات ما وراء اللغة، رموز بصرية).</li>
+                </ul>
+                <p><strong>منهجية الدليل (Methods):</strong> S3 guideline وفق AWMF، مراجعة منهجية <span class="eng-term">systematic literature review</span> (1999-2021)، اعتماد على <span class="eng-term">RCTs</span> وتحليلات تلوية، ومؤتمرات توافق. تم تقييم الأدلة وتصنيف التوصيات.</p>
+                <div class="small-note"><i class="fas fa-chart-line"></i> أحجام التأثير: <span class="eng-term">Cohen's d, Hedges' g, SMD</span> – صغير ≥0.20، متوسط 0.50-0.80، كبير ≥0.80.</div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header header-orange">
+                <i class="fas fa-hourglass-half"></i> الصفحة 2 (تكملة) · Late Talkers (LT)
+                <span class="page-badge">صفحة 2</span>
+            </div>
+            <div class="card-content">
+                <p><span class="keyword">Late Talkers (LT):</span> أطفال بين 24 و 36 شهراً. المعيار: مفردات أقل من 50 كلمة أو غياب الجمع بين كلمتين بعمر 24 شهراً (<span class="eng-term">no word combinations by 2nd birthday</span>). الانتشار ~15%.</p>
+                <ul>
+                    <li><i class="fas fa-chart-line list-icon"></i> التطور بعمر 3 سنوات: ⅓ يلتحقون بالأقران، ⅓ يصبحون DLD، ⅓ عجز لغوي مستمر.</li>
+                    <li><i class="fas fa-users list-icon"></i> <strong>التدخل الأولي:</strong> 
+                        <br>✔ <span class="eng-term">Expressive delay only</span> → <span class="keyword">Parent-based intervention</span> (مثل Heidelberg Parent-Based Language Intervention) (g=0.82).
+                        <br>✔ في حال عدم التحسن أو وجود <span class="eng-term">receptive deficits</span> أو عوامل خطر → <span class="keyword">Child-centered language therapy</span> (d=-0.20 إلى 0.90).</li>
+                </ul>
+                <div class="small-note"><i class="fas fa-flag-checkered"></i> مصطلحات: <span class="eng-term">Familial disposition for DLD, low parental education, nonverbal cognitive abilities</span> كعوامل خطر إضافية.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================= الصفحة 3 (SSD و Lexical-semantic) ======================= -->
+    <div class="grid">
+        <div class="card">
+            <div class="card-header header-teal">
+                <i class="fas fa-microphone-alt"></i> الصفحة 3 · Speech Sound Disorders (SSD)
+                <span class="page-badge">صفحة 3</span>
+            </div>
+            <div class="card-content">
+                <p><strong>تصنيف SSDs حسب الدليل (شكل 1):</strong></p>
+                <ul>
+                    <li><span class="keyword">Phonological disorder (DLD)</span> – أخطاء قاعدية ثابتة أو غير ثابتة.
+                        <ul>
+                            <li>▪ <span class="eng-term">Consistent phonological disorder</span> → علاج صوتي أو مدمج (PhonoSens) (d=0.89–1.04).</li>
+                            <li>▪ <span class="eng-term">Inconsistent phonological disorder</span> → <span class="eng-term">Core Vocabulary Therapy</span>.</li>
+                        </ul>
+                    </li>
+                    <li><span class="keyword">Phonetic disorder (articulation)</span> – ليست DLD، علاج حركي (<span class="eng-term">Van Riper approach</span>).</li>
+                </ul>
+                <p><strong>الانتشار:</strong> 3.8–16%، نسبة الأولاد : البنات 3:1. يجب البدء من عمر 3 سنوات للاضطراب الصوتي.</p>
+                <div class="small-note"><span class="eng-term">Phonological processes, atypical phonological error patterns, developmental verbal dyspraxia (CAS)</span> – تمييز مهم.</div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header header-purple">
+                <i class="fas fa-book-open"></i> الصفحة 3 · Lexical-semantic impairment
+                <span class="page-badge">صفحة 3</span>
+            </div>
+            <div class="card-content">
+                <p><span class="eng-term">Lexical-semantic impairment</span>: ضعف المفردات (المعنى والاسترجاع). ~25% من أطفال DLD يعانون <span class="eng-term">word finding difficulties</span>.</p>
+                <ul>
+                    <li><i class="fas fa-tasks list-icon"></i> <strong>مكونات التدخل الفعال:</strong> فهم الرموز، تصنيف الكلمات (superordinate / subordinate)، اختيار كلمات مستهدفة، تحسين البنية الدلالية، استراتيجيات التذكر.</li>
+                    <li><i class="fas fa-chart-simple list-icon"></i> <strong>حجم التأثير:</strong> g=0.88 (كبير) للتدخل على المفردات. يجب البدء من عمر 3 سنوات أو حتى قبلها عند LT.</li>
+                    <li>الطرق: دمج ضمني (<span class="eng-term">input enhancement</span>) وصريح (<span class="eng-term">metalinguistic strategies</span>) مع دعم بصري وإيماءات.</li>
+                </ul>
+                <div class="small-note">مصطلحات: <span class="eng-term">mapping of phonological word form and meaning, retrieval, naming games, semantic fields</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================= الصفحة 4 (البراغماتيا + ثنائية اللغة + إعادة التأهيل الداخلي + AAC) ======================= -->
+    <div class="grid">
+        <div class="card">
+            <div class="card-header header-rose">
+                <i class="fas fa-comments"></i> الصفحة 4 · Pragmatic impairment + Multilingualism
+                <span class="page-badge">صفحة 4</span>
+            </div>
+            <div class="card-content">
+                <p><strong>Pragmatic-communicative impairment:</strong> صعوبات في استخدام اللغة اجتماعياً – <span class="eng-term">turn-taking, nonverbal communication, emotion recognition, coherence, cohesion</span>. التدخلات مبنية على أدلة من ASD.</p>
+                <p><strong>Bi-/multilingualism:</strong> تعدد اللغات ليس سبباً لـ DLD ولا يزيد الخطر. التمييز التشخيصي بين <span class="eng-term">environmental language difficulties (interference)</span> و DLD (يؤثر على جميع اللغات).</p>
+                <ul>
+                    <li><i class="fas fa-language list-icon"></i> التوصية: استخدام نفس طرق العلاج الفعالة لأحاديي اللغة، وإشراك اللغة الأولى كلما أمكن (<span class="eng-term">transfer effects</span>). العلاج بلغة واحدة فقط فعال أيضاً.</li>
+                    <li><i class="fas fa-people-arrows list-icon"></i> لا حاجة لقاعدة "one-parent-one-language"، بل يتحدث الوالدان باللغة التي يفضلانها.</li>
+                </ul>
+                <div class="small-note"><span class="eng-term">Language mixing, pedagogical language support, ICF model</span>.</div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header header-gray">
+                <i class="fas fa-hospital-user"></i> الصفحة 4 · Inpatient rehab + Comorbidities & AAC
+                <span class="page-badge">صفحة 4-5</span>
+            </div>
+            <div class="card-content">
+                <p><strong>Inpatient language rehabilitation:</strong> خاص بألمانيا، فعال (د=0.89 للفهم، د=0.60 للمفردات التعبيرية). يوصى به عند محدودية العلاج الخارجي.</p>
+                <p><strong>DLD مع إعاقة ذهنية / متلازمات / إعاقات متعددة:</strong> تدخل مبكر ضمن فريق متعدد التخصصات، مع استخدام <span class="eng-term">Augmentative and Alternative Communication (AAC)</span>:</p>
+                <ul>
+                    <li><i class="fas fa-hand-peace list-icon"></i> <span class="eng-term">Unaided AAC</span>: إيماءات، تعابير وجه، لغة إشارة.</li>
+                    <li><i class="fas fa-tablet-alt list-icon"></i> <span class="eng-term">Aided low-tech</span>: لوحات تواصل، صور، بطاقات.</li>
+                    <li><i class="fas fa-microchip list-icon"></i> <span class="eng-term">Aided high-tech</span>: أجهزة إلكترونية، أجهزة لوحية بنظام توليد كلام.</li>
+                </ul>
+                <div class="small-note"><span class="eng-term">Modeling</span> لتعليم استخدام AAC، وتحسين مهارات التواصل واللغة.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================= الصفحة 5 (الجدول 1 + ASD + صمت اختياري + فقدان سمع) ======================= -->
+    <div class="card" style="margin-bottom: 2rem;">
+        <div class="card-header header-mint">
+            <i class="fas fa-chalkboard"></i> الصفحة 5 · جدول 1: الطرق الضمنية والصريحة + حالات خاصة
+            <span class="page-badge">صفحة 5</span>
+        </div>
+        <div class="card-content">
+            <div class="two-col-list">
+                <div>
+                    <i class="fas fa-eye-slash"></i> <strong>Implicit methods (ضمنية)</strong>
+                    <ul style="margin-top: 6px;">
+                        <li><span class="eng-term">Input enhancement, focused stimulation</span></li>
+                        <li><span class="eng-term">Modeling</span> (نموذجة)</li>
+                        <li><span class="eng-term">Auditory bombardment</span></li>
+                        <li><span class="eng-term">Conversational recasting, expansion</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <i class="fas fa-brain"></i> <strong>Explicit methods (صريحة)</strong>
+                    <ul style="margin-top: 6px;">
+                        <li><span class="eng-term">Elicitation techniques, prompting</span></li>
+                        <li><span class="eng-term">Elicited imitation</span></li>
+                        <li><span class="eng-term">Metalinguistic instruction + visualizations</span></li>
+                    </ul>
+                </div>
+            </div>
+            <p><strong>حالات خاصة مكملة من الصفحة 5:</strong></p>
+            <ul>
+                <li><i class="fas fa-infinity"></i> <span class="eng-term">Autism Spectrum Disorder (ASD)</span> – تدخل مبكر قائم على الأدلة (S3 guideline منفصل).</li>
+                <li><i class="fas fa-lock"></i> <span class="eng-term">Selective mutism</span> – اضطراب قلق، العلاج السلوكي تعريضي + إدارة طوارئ + إزالة حساسية.</li>
+                <li><i class="fas fa-deaf"></i> <span class="eng-term">Hearing loss</span> – فحص سمع حديثي الولادة، تدخل أسري من عمر 0.5-5 سنوات، ومن عمر 3 سنوات تكييف علاج DLD.</li>
+            </ul>
+            <div class="small-note"><i class="fas fa-ear-listen"></i> <span class="eng-term">Cochlear implants, family-centered early intervention, auditory and memory skills training</span>.</div>
+        </div>
+    </div>
+
+    <!-- ======================= الصفحة 6 (جدول 2 الرئيسي + أحجام التأثير) ======================= -->
+    <div class="card">
+        <div class="card-header header-orange">
+            <i class="fas fa-table"></i> الصفحة 6 · جدول 2: ملخص التدخلات والتوصيات وأحجام التأثير
+            <span class="page-badge">صفحة 6</span>
+        </div>
+        <div class="card-content">
+            <div class="table-mini">
+                <p><strong>أهم الأرقام والتوصيات (مأخوذة من الجدول 2):</strong></p>
+                <ul>
+                    <li><span class="eng-term">Late Talker – parent-centered</span> → Hedges g=0.82 (تعبيري) <span class="badge">Shall</span></li>
+                    <li><span class="eng-term">LT child-centered therapy</span> → g=0.73 (تعبيري) / -0.20 (استقبالي) <span class="badge">Should</span></li>
+                    <li><span class="eng-term">Phonological SSD integrated therapy (PhonoSens)</span> → d=0.89–1.04 <span class="badge">Shall from age 3</span></li>
+                    <li><span class="eng-term">Vocabulary intervention</span> → g=0.88 <span class="badge">Shall from age 3</span></li>
+                    <li><span class="eng-term">Grammatical intervention (recasts)</span> → mean d=0.96 (قريب المدى) و 0.76 (بعيد المدى)</li>
+                    <li><span class="eng-term">Group vs individual therapy</span> → لا فرق (SMD=0.01)</li>
+                    <li><span class="eng-term">Inclusion of typically developing peers</span> → فعال جداً SMD=2.29</li>
+                    <li><span class="eng-term">Inpatient rehabilitation</span> → d=0.89 (فهم) و 0.60 (تعبيري) <span class="badge">Should be considered</span></li>
+                </ul>
+            </div>
+            <div class="small-note"><i class="fas fa-calculator"></i> مصطلحات: <span class="eng-term">Standardized Mean Difference (SMD), pre-post follow-up, intention-to-treat, clinician-implemented vs parent-implemented</span>.</div>
+        </div>
+    </div>
+
+    <!-- ======================= الصفحة 7 (التوصيات التربوية + الحاجة للبحث + تضارب المصالح) ======================= -->
+    <div class="grid">
+        <div class="card">
+            <div class="card-header header-blue">
+                <i class="fas fa-school"></i> الصفحة 7 · توصيات تعليمية وفجوات بحثية
+                <span class="page-badge">صفحة 7</span>
+            </div>
+            <div class="card-content">
+                <p><strong>Education & ICF model:</strong> يجب دمج التكيف اللغوي في الروضة والمدرسة – تبسيط السياقات اللغوية، دعم فهم المهام، مراعاة القيود اللغوية والتواصلية.</p>
+                <p><strong>Need for action and research:</strong> أبحاث ألمانيا ضعيفة (5 RCTs فقط). العلاج يبدأ متأخراً (5-9 سنوات). تدريب الوالدين نادر وغير ممول. يوصى بتعديل ممارسات العلاج لتشمل العلاج الجماعي، العلاج عبر الإنترنت، والتدخل المبكر.</p>
+                <div class="small-note"><span class="eng-term">Remedy guidelines, online therapy, intensive vs extensive therapy, interval therapy, bio-psycho-social ICF model</span></div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header header-gray">
+                <i class="fas fa-gavel"></i> الصفحة 7 · تضارب المصالح والمراجع
+                <span class="page-badge">صفحة 7-8</span>
+            </div>
+            <div class="card-content">
+                <p><strong>Conflict of interest:</strong> بعض المؤلفين يمتلكون حقوق طرق علاجية (P.O.P.T., PLAN, PhonoSens) أو يتلقون رسوماً.</p>
+                <p><strong>المراجع الأساسية (من الصفحة 8):</strong></p>
+                <ul>
+                    <li>Law et al. 2003 (Cochrane) – فعالية العلاج اللغوي.</li>
+                    <li>Roberts & Kaiser 2011 – تدخلات الوالدين meta-analysis.</li>
+                    <li>Marulis & Neuman 2010 – تدخل المفردات meta-analysis.</li>
+                    <li>Cleave et al. 2015 – recasts meta-analysis.</li>
+                    <li>Siemons-Lühring 2021 & 2023 – PhonoSens RCT و متابعة إملائية.</li>
+                </ul>
+                <div class="small-note"><i class="fas fa-quote-right"></i> معظم الأدلة من دراسات عالمية، وليس ألمانية.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- خريطة ذهنية شاملة سريعة (كويز) -->
+    <div class="card" style="background: #fefdf7;">
+        <div class="card-header header-teal">
+            <i class="fas fa-mind-share"></i> خريطة ذهنية سريعة للامتحان (جميع الصفحات)
+            <span class="page-badge">مراجعة نهائية</span>
+        </div>
+        <div class="card-content">
+            <div style="display: flex; flex-wrap: wrap; gap: 1.2rem; justify-content: space-between;">
+                <div style="flex:1; min-width: 200px;">
+                    <i class="fas fa-arrow-right"></i> <strong>تصنيف DLD vs NON-DLD</strong><br>
+                    ✔ Phonological, lexical-semantic, morpho-syntactic, pragmatic = DLD<br>
+                    ✘ Phonetic (articulation) ≠ DLD<br>
+                    ✘ Environmental language difficulties ≠ DLD
+                </div>
+                <div style="flex:1; min-width: 200px;">
+                    <i class="fas fa-arrow-right"></i> <strong>حجم التأثير الكبير (≥0.80)</strong><br>
+                    Parent training (g=0.82)<br>
+                    Phonological SSD (d=0.89–1.04)<br>
+                    Vocabulary (g=0.88)<br>
+                    Inpatient rehab (d=0.89 فهم)
+                </div>
+                <div style="flex:1; min-width: 200px;">
+                    <i class="fas fa-arrow-right"></i> <strong>طرق ضمنية vs صريحة</strong><br>
+                    ضمني: recast, modeling, input enhancement<br>
+                    صريح: elicitation, metalinguistic
+                </div>
+            </div>
+            <hr>
+            <p><i class="fas fa-check-circle"></i> <strong>نقاط لا تنسى:</strong> لا فرق بين علاج فردي/جماعي. تدريب الوالدين فعال مثل المعالج. تعدد اللغات ليس سبباً لـ DLD. التدخل المبكر لـ LT يقلل DLD لاحقاً. AAC ضروري في الإعاقات الشديدة.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <span><i class="fas fa-feather-alt"></i> made by Masa</span><br>
+        <span style="font-size: 0.7rem;">كويز مادة اضطرابات اللغة تاريخ 6\4\2026</span>
+    </div>
+</div>
+</body>
+</html>
